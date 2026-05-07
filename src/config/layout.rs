@@ -33,6 +33,7 @@ pub struct Rect {
     pub h: u32,
 }
 
+#[derive(Debug, Clone)]
 pub struct LayoutIntent {
     pub mapped: Vec<(Window, Rect)>,
     pub unmapped: Vec<Window>
